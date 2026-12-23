@@ -1,9 +1,9 @@
 # =====================================================
 # Site Identity
 # =====================================================
-title: "Welcome"
+title: "Chenhaoyue (Iris) Wang"
 name: "Chenhaoyue (Iris) Wang"
-description: "Ph.D. Candidate at UCLA — Computational Materials, DFT/MD, Spin Transport, Batteries"
+description: "Computational materials and scientific computing: atomistic simulation, data-driven modeling, quantum transport, and battery experiments."
 url: "https://iris-wang-233.github.io"
 baseurl: ""
 minimal_mistakes_skin: "air" 
@@ -25,90 +25,18 @@ author:
  # orcid: "https://orcid.org/"
 
 
-  email: "wchy_nt@outlook.com"
-  linkedin: "chenhaoyue-wang"
-  github: "iris-wang-233"
-  
 #  googlescholar: "https://scholar.google.com/"
 #  orcid: "https://orcid.org/"
 
 # =====================================================
 # Theme Settings
 # =====================================================
-remote_theme: "mmistakes/minimal-mistakes"
+
 site_theme: "default"  # optional for academicpages
 markdown: kramdown
 highlighter: rouge
 
 # =====================================================
-# Plugins
-# =====================================================
-plugins:
-  - jekyll-include-cache
-  - jekyll-paginate
-  - jekyll-sitemap
-  - jekyll-feed
-  - jekyll-remote-theme
-
-# =====================================================
-# Collections (optional if you plan to use projects)
-# =====================================================
-collections:
-  projects:
-    output: true
-    permalink: /research/:name/
-
-# Site Author - The following control what appear as part of the author content on the side bar.
-#               If a field is blank the icon and link will not appear, otherwise it will be shown.
-#               Additional customization can be done by editing /_includes/author-profile.html
-
-  # Academic websites
-  academia         : # URL
-  arxiv            : # URL - Update with the correct link to your profile
-  googlescholar    : "https://scholar.google.com/citations?user=PS_CX0AAAAAJ"
-  inspire-hep      : # URL
-  impactstory      : # URL
-  orcid            : "http://orcid.org/yourorcidurl"
-  semantic         : # URL
-  pubmed           : "https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
-  researchgate     : # URL
-  scopus           : # URL
-
-  # Repositories and software development
-  bitbucket        : # Username - Update with your username on the site
-  codepen          : # Username
-  dribbble         : # Username
-  github           : "academicpages"
-  kaggle           : # Username  
-  stackoverflow    : # User number or user number and name (i.e., use "1" or "1/jeff-atwood")    
-
-  # Social media
-  artstation       : # Username
-  bluesky          : "bsky.app" # Replace this with you Bluesky username
-  facebook         : # Username
-  flickr           : # Username
-  foursquare       : # Username
-  goodreads        : # Username
-  google_plus      : # Username
-  keybase          : # Username
-  instagram        : # Username
-  lastfm           : # Username
-  linkedin         : # Username
-  mastodon         : # URL
-  medium           : # URL
-  pinterest        : # Username
-  soundcloud       : # Username
-  steam            : # Username
-  telegram         : # URL
-  tumblr           : # Username
-  twitter          : # Username for X / Twitter
-  vine             : # Username
-  weibo            : # Username
-  wikipedia        : # Username
-  xing             : # Username
-  youtube          : # Username
-  zhihu            : # Username
-
 # Publication Category - The following the list of publication categories and their headings
 publication_category:
   books:
@@ -227,8 +155,6 @@ markdown_ext: "markdown,mkdown,mkdn,mkd,md"
 
 
 # Conversion
-markdown: kramdown
-highlighter: rouge
 lsi: false
 excerpt_separator: "\n\n"
 incremental: false
@@ -386,3 +312,7 @@ compress_html:
   clippings: all
   ignore:
     envs: development
+
+# HEO remains hidden until its content is approved.
+portfolio_review: false
+locale: en-US

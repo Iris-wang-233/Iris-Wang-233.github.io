@@ -1,36 +1,6 @@
 ---
-layout: archive
-title: "Publications"
+layout: portfolio
+title: "Publications & research"
 permalink: /publications/
-author_profile: true
 ---
-
-{% if site.author.googlescholar %}
-  <div class="wordwrap">You can also find my articles on <a href="{{site.author.googlescholar}}">my Google Scholar profile</a>.</div>
-{% endif %}
-
-{% include base_path %}
-
-<!-- New style rendering if publication categories are defined -->
-{% if site.publication_category %}
-  {% for category in site.publication_category  %}
-    {% assign title_shown = false %}
-    {% for post in site.publications reversed %}
-      {% if post.category != category[0] %}
-        {% continue %}
-      {% endif %}
-      {% unless title_shown %}
-        <h2>{{ category[1].title }}</h2><hr />
-        {% assign title_shown = true %}
-      {% endunless %}
-      {% include archive-single.html %}
-    {% endfor %}
-  {% endfor %}
-{% else %}
-  {% for post in site.publications reversed %}
-    {% include archive-single.html %}
-  {% endfor %}
-{% endif %}
-
-
-
+<header class="page-top"><p class="eyebrow">Chenhaoyue (Iris) Wang</p><h1>Publications & research</h1><p class="lead">Selected research links from my existing portfolio.</p></header><ul class="resource-list"><li><a href="https://arxiv.org/abs/2510.03530">Transport behaviors in flat-band materials</a> · Preprint</li><li><a href="https://doi.org/10.1016/j.mechmat.2023.104903">Mechanics of Materials (2023), article 104903</a></li><li><a href="https://doi.org/10.48550/arXiv.2501.11239">Related research: arXiv:2501.11239</a> · Preprint</li><li><a href="https://doi.org/10.48550/arXiv.2510.01419">Related research: arXiv:2510.01419</a> · Preprint</li></ul><div class="actions"><a class="button" href="{{ '/files/Chenhaoyue_Wang_CV.pdf' | relative_url }}">Academic CV (PDF)</a><a href="{{ '/posters/' | relative_url }}">Conference posters</a></div>

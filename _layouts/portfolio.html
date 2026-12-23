@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.title | escape }} · Iris Wang</title>
+<meta name="description" content="{{ page.description | default: site.description | escape }}">
+<link rel="canonical" href="{{ page.url | absolute_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/portfolio.css' | relative_url }}">
+{% if page.published == false %}<meta name="robots" content="noindex, nofollow">{% endif %}
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="header"><a class="brand" href="{{ '/' | relative_url }}">IRIS WANG<span>Computational materials & scientific computing</span></a>
+<nav aria-label="Main navigation">{% for item in site.data.navigation.main %}<a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title }}</a>{% endfor %}</nav></header>
+<main id="main" tabindex="-1">{{ content }}</main>
+<footer><div><strong>Chenhaoyue (Iris) Wang</strong><p>Materials modeling. Scientific computing. Experimental perspective.</p></div><div><a href="mailto:wchy_nt@outlook.com">Email</a> · <a href="https://www.linkedin.com/in/chenhaoyue-wang/">LinkedIn</a> · <a href="https://github.com/iris-wang-233">GitHub</a><p><a href="{{ '/cv/' | relative_url }}">Academic CV</a> · <a href="{{ '/posters/' | relative_url }}">Posters</a></p></div></footer>
+</body></html>

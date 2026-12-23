@@ -1,38 +1,6 @@
 ---
-layout: single
+layout: portfolio
 title: "Posters"
 permalink: /posters/
-author_profile: true
-classes: wide
 ---
-
-<h2>Electronic and Mechanical Property of Silicon Kagome Lattices</h2>
-<div style="background:#ffffff;padding:0;margin:0;border-radius:0;">
-  <iframe src="/files/Solid_state.pdf"
-          width="100%" height="800px"
-          style="border:none;display:block;margin:0 auto;box-shadow:none;
-          background:#ffffff;border-radius:0;"></iframe>
-</div>
-
-<h2>Battery Design of Graphene Shell in Lithium Ion Battery</h2>
-<div style="background:#ffffff;padding:0;margin:0;border-radius:0;">
-  <iframe src="/files/Li_ion_1.pdf"
-          width="100%" height="800px"
-          style="border:none;display:block;margin:0 auto;box-shadow:none;
-          background:#ffffff;border-radius:0;"></iframe>
-</div>
-
-<h2>Size Engineering of Graphene Shells by Template CVD Method</h2>
-<div style="background:#ffffff;padding:0;margin:0;border-radius:0;">
-  <iframe src="/files/Li_ion_2.pdf"
-          width="100%" height="800px"
-          style="border:none;display:block;margin:0 auto;box-shadow:none;
-          background:#ffffff;border-radius:0;"></iframe>
-</div>
-
-
-
-
-
-
-
+<header class="page-top"><p class="eyebrow">Chenhaoyue (Iris) Wang</p><h1>Posters & presentations</h1><p class="lead">Supporting research material, available as PDFs.</p></header><ul class="resource-list"><li><a href="{{ '/files/Solid_state.pdf' | relative_url }}">Electronic and mechanical properties of silicon Kagome lattices</a></li><li><a href="{{ '/files/Li_ion_1.pdf' | relative_url }}">Battery design of graphene shells in lithium-ion batteries</a></li><li><a href="{{ '/files/Li_ion_2.pdf' | relative_url }}">Size engineering of graphene shells by template CVD</a></li></ul>
